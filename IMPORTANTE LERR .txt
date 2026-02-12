@@ -1,0 +1,35 @@
+_______________________________________________________________________________________________________________________
+
+----------------------------------------------ART & SABOR--------------------------------------------------------------
+
+*********************************************IMPORTANTE LEER:**********************************************************
+
+
+
+PARA PODER USAR EL SOFTWARE SE NECSESITA:
+
+-° Tener instalado el Java.
+-° Tener instalado XAMPP O WampServer (Para iniciar el PHP).
+-° Sistema Operativo: Windows XP, en adelante de 64/86 bits.
+-° Contar con 2 GB de RAM o más para la ejecución del programa.
+-° Contar con 1 GB de espacio de disco duro.
+-° Unidad de DVD-ROM.
+-° En la base de datos, se debe importar la base en XAMMP O WampServer,asimismo debe contener el mismo nombre de 
+   la base de datos que se encuentra en el programa
+
+PROCESO PARA ACTIVAR BASE DE DATOS:
+-Instalar XAMPP o WampServer.
+-Acceder a PHP.
+-Crear nueva base de datos con el nombre "tienda_art_&_sabor"
+-Despues, seleccione la opción importar.
+-Selecione la opción "Selecionar Archivo:".
+-Examinar dentro de la carpeta base de dato.
+-Seleccionar el archivo zip "tienda_art___sabor.sql (1).zip"
+
+CONTRASEÑA PARA INSTALAR EL SOFTWARE:
+Contraseña: DIX-001
+
+PARA ACCEDER AL SISTEMA DE PROGRAMA COMO ADMINISTRADOR:
+
+Usuario: adminstore
+Contraseña: delmonteays
